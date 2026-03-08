@@ -5,7 +5,7 @@ from colorama import Fore, init
 
 init(autoreset=True)
 
-FILE_PATH = os.path.join("json", "Students.json")
+FILE_PATH = os.path.join("Students.json")
 
 def load_students():
     try:
@@ -137,4 +137,5 @@ if __name__ == "__main__":
     try:
         main()
     except KeyboardInterrupt:
+
         print(f"\n{Fore.YELLOW}Keyboard interrupt(CRTL + C), ending program...")
